@@ -17,7 +17,7 @@ I'm a passionate developer with experience in building bots, APIs, and full-stac
 ![GitHub](https://img.shields.io/badge/-GitHub-333333?style=for-the-badge&logo=github)
 
 ## 📊 GitHub Stats:
-![Your Name's GitHub Stats](https://github-readme-stats.vercel.app/api?username=zyflou&show_icons=true&hide_border=true&theme=radical)
+![zyflou's GitHub Stats](https://github-readme-stats.vercel.app/api?username=zyflou&show_icons=true&hide_border=true&theme=radical)
 
 ## 🏆 Trophies:
 ![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=zyflou&theme=dracula)
